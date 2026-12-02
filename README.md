@@ -1,50 +1,104 @@
+ 
 <div align="center">
 
-# ¡Hey! 👋 Soy Nicolás Sogamoso
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:020617,50:075985,100:00D9FF&height=180&section=header&text=DATABASE%20UNIVERSE&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=45" width="100%">
 
-### 💻 Building ideas into digital solutions. 🚀
+# `> SYSTEM ONLINE_`
 
-**Desarrollador de software en formación | Tecnología · Automatización · Desarrollo**
+### WELCOME TO MY DIGITAL WORLD
 
-[![GitHub](https://img.shields.io/badge/GitHub-NicoSogamoso-181717?style=for-the-badge&logo=github)](https://github.com/NicoSogamoso)
+**DATABASE ENGINEER IN PROGRESS | BACKEND DEVELOPER | TECH ENTHUSIAST**
+
+<img src="./png.gif" width="380" alt="Robot futurista de bases de datos">
+
+`[ INITIALIZING DATABASE... ]`  
+`[ ACCESS GRANTED ✔ ]`
 
 </div>
 
 ---
 
-### 🧑‍💻 Sobre mí
+## 🕹️ PLAYER PROFILE
 
-- 🌱 En formación en **Análisis y Desarrollo de Software**.
-- ⚙️ Me interesa crear soluciones que automaticen procesos y resuelvan problemas reales.
-- 💡 Disfruto aprender nuevas tecnologías, explorar herramientas y convertir ideas en proyectos.
-- 🎯 Mi objetivo: crecer como desarrollador y construir software útil, funcional y bien diseñado.
+```yaml
+╔══════════════════════════════════╗
+║          PLAYER PROFILE         ║
+╠══════════════════════════════════╣
+║ PLAYER    : Nicolás Sogamoso     ║
+║ CLASS     : Software Developer   ║
+║ SPECIALTY : Databases & Backend  ║
+║ STATUS    : Always Learning      ║
+║ LEVEL     : Building Experience  ║
+║ MISSION   : Build the Future     ║
+╚══════════════════════════════════╝
+```
 
-### 🛠️ Tecnologías y herramientas
-
-<!-- Personaliza esta sección con las tecnologías que realmente utilizas. -->
+## 🧠 DATABASE CORE
 
 <div align="center">
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Google Apps Script](https://img.shields.io/badge/Google_Apps_Script-4285F4?style=for-the-badge&logo=google&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,sqlite&theme=dark" />
+
+### DATABASE TECHNOLOGIES
+
+![SQL](https://img.shields.io/badge/SQL-00D9FF?style=for-the-badge&logo=databricks&logoColor=black)
+![MySQL](https://img.shields.io/badge/MySQL-00758F?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
 
 </div>
 
-### 📊 Mi actividad en GitHub
+## ⚙️ DEVELOPMENT SYSTEM
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=NicoSogamoso&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github)
+<img src="https://skillicons.dev/icons?i=html,css,javascript,typescript,python,java,git,github,vscode&theme=dark" />
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=NicoSogamoso&layout=compact&theme=tokyonight&hide_border=true)
+</div>
 
-![GitHub Streak](https://streak-stats.demolab.com?user=NicoSogamoso&theme=tokyonight&hide_border=true)
+## 🚀 CURRENT MISSIONS
+
+| Mission | Status |
+|---|---|
+| Database Architecture | `IN PROGRESS` |
+| SQL & Query Optimization | `LEARNING` |
+| Backend Development | `BUILDING` |
+| Software Automation | `ACTIVE` |
+| New Technologies | `UNLOCKING` |
+
+## 🖥️ TERMINAL ACCESS
+
+```sql
+-- DATABASE CONNECTION ESTABLISHED
+
+SELECT
+    ambition,
+    creativity,
+    knowledge
+FROM developer
+WHERE passion = 'technology';
+
+-- RESULT: BUILD SOMETHING AMAZING 🚀
+```
+
+```bash
+> booting developer environment...
+> loading database modules...
+> connecting to SQL server...
+> compiling ideas...
+> deploying solutions...
+
+[SUCCESS] SYSTEM READY ✔
+```
+
+## 📊 GITHUB ANALYTICS
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=NicoSogamoso&show_icons=true&theme=tokyonight&hide_border=true&bg_color=050816&title_color=00D9FF&icon_color=00D9FF&text_color=FFFFFF" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NicoSogamoso&layout=compact&theme=tokyonight&hide_border=true&bg_color=050816&title_color=00D9FF&text_color=FFFFFF" />
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=NicoSogamoso&theme=tokyonight&hide_border=true&background=050816&ring=00D9FF&fire=00D9FF&currStreakLabel=00D9FF" width="70%" />
 
 </div>
 
@@ -52,8 +106,12 @@
 
 <div align="center">
 
-### ✨ Code. Learn. Build. Repeat.
+### 🌌 KEEP BUILDING. KEEP LEVELING UP.
 
-*Un commit a la vez, construyendo mi camino en el mundo del desarrollo.* 💙
+`01001000 01000101 01001100 01001100 01001111`
+
+**INSERT INTO future VALUES ('SUCCESS');**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:075985,100:00D9FF&height=120&section=footer" width="100%">
 
 </div>
