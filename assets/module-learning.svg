@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="180" viewBox="0 0 200 180">
+<style>
+ .tw{animation:tw 3s ease-in-out infinite}
+ @keyframes tw{0%,100%{opacity:.15}50%{opacity:1}}
+ .spin{transform-box:fill-box;transform-origin:center;animation:spin 18s linear infinite}
+ .spinr{transform-box:fill-box;transform-origin:center;animation:spin 26s linear infinite reverse}
+ @keyframes spin{to{transform:rotate(360deg)}}
+ .float{transform-box:fill-box;transform-origin:center;animation:float 7s ease-in-out infinite}
+ @keyframes float{0%,100%{transform:translate(0,0) rotate(-7deg)}50%{transform:translate(0,-16px) rotate(7deg)}}
+ .drift{animation:drift 9s ease-in-out infinite}
+ @keyframes drift{0%,100%{transform:translate(0,0)}50%{transform:translate(0,-8px)}}
+ .blink{animation:blink 1.4s steps(2,start) infinite}
+ @keyframes blink{to{visibility:hidden}}
+ .pulse{animation:pulse 2.6s ease-in-out infinite}
+ @keyframes pulse{0%,100%{opacity:.45}50%{opacity:1}}
+ .flick{animation:flick 5s linear infinite}
+ @keyframes flick{0%,19%,22%,62%,64%,100%{opacity:1}20%,63%{opacity:.4}}
+</style>
+<defs>
+ <filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="3.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <filter id="softglow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="1.6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <filter id="blur30" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="30"/></filter>
+ <linearGradient id="neon" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#00F0FF"/><stop offset=".5" stop-color="#8B5CFF"/><stop offset="1" stop-color="#FF2BD6"/></linearGradient>
+ <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1B2A6B" stop-opacity=".55"/><stop offset="1" stop-color="#070B24" stop-opacity=".9"/></linearGradient>
+ <linearGradient id="suit" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#A9B6E8"/></linearGradient>
+ <linearGradient id="visor" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1B0F4A"/><stop offset=".55" stop-color="#0A1B5C"/><stop offset="1" stop-color="#00C8FF"/></linearGradient>
+ <linearGradient id="solar" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0A2A8A"/><stop offset="1" stop-color="#2D7BFF"/></linearGradient>
+ 
+</defs>
+
+<clipPath id="mclip"><path d="M22,4 H178 L196,22 V158 L178,176 H22 L4,158 V22 Z"/></clipPath>
+<path d="M22,4 H178 L196,22 V158 L178,176 H22 L4,158 V22 Z" fill="#02030D"/>
+<g clip-path="url(#mclip)">
+ <g filter="url(#blur30)" opacity=".9"><ellipse cx="100" cy="70" rx="70" ry="50" fill="#00F0FF" opacity="0.5"/></g>
+ <g><circle class="tw" cx="62.1" cy="129.2" r="1" fill="#FFFFFF" style="animation-delay:-3.3s;animation-duration:6s"/><circle class="tw" cx="187.5" cy="18.9" r="0.9" fill="#FFFFFF" style="animation-delay:-1.3s;animation-duration:2.5s"/><circle class="tw" cx="149.9" cy="75.5" r="1" fill="#BFF8FF" style="animation-delay:-3.2s;animation-duration:2.5s"/><circle class="tw" cx="182.2" cy="3.2" r="0.5" fill="#E3C9FF" style="animation-delay:-0.9s;animation-duration:2.7s"/><circle class="tw" cx="186.2" cy="107.9" r="1.3" fill="#FFC2F1" style="animation-delay:-1.8s;animation-duration:3.7s"/><circle class="tw" cx="175.4" cy="74" r="0.5" fill="#FFFFFF" style="animation-delay:-2.2s;animation-duration:3.1s"/><circle class="tw" cx="116.3" cy="8.8" r="0.4" fill="#FFFFFF" style="animation-delay:-0.1s;animation-duration:4s"/><circle class="tw" cx="85.8" cy="156.3" r="1" fill="#BFF8FF" style="animation-delay:-0.8s;animation-duration:5.2s"/><circle class="tw" cx="123.7" cy="99.6" r="0.5" fill="#E3C9FF" style="animation-delay:-2s;animation-duration:2.1s"/><circle class="tw" cx="34" cy="169.8" r="0.6" fill="#FFC2F1" style="animation-delay:-3.1s;animation-duration:4s"/><circle class="tw" cx="171.9" cy="170.8" r="0.9" fill="#FFFFFF" style="animation-delay:-0.7s;animation-duration:3.5s"/><circle class="tw" cx="153.6" cy="78.4" r="0.4" fill="#FFFFFF" style="animation-delay:-3.7s;animation-duration:2s"/><circle class="tw" cx="118.1" cy="109.7" r="1.1" fill="#BFF8FF" style="animation-delay:-1s;animation-duration:3.2s"/><circle class="tw" cx="35.9" cy="122.4" r="0.5" fill="#E3C9FF" style="animation-delay:-4s;animation-duration:3.6s"/><circle class="tw" cx="46.7" cy="35" r="1" fill="#FFC2F1" style="animation-delay:-3.9s;animation-duration:4.4s"/><circle class="tw" cx="163.7" cy="52.3" r="0.9" fill="#FFFFFF" style="animation-delay:-0.8s;animation-duration:4.5s"/><circle class="tw" cx="130.4" cy="159.6" r="0.9" fill="#FFFFFF" style="animation-delay:-3.7s;animation-duration:3.3s"/><circle class="tw" cx="136.9" cy="58.9" r="1.3" fill="#BFF8FF" style="animation-delay:-3.5s;animation-duration:2.6s"/><circle class="tw" cx="155.4" cy="85.7" r="1.2" fill="#E3C9FF" style="animation-delay:-1.6s;animation-duration:2.9s"/><circle class="tw" cx="131.2" cy="116.7" r="0.8" fill="#FFC2F1" style="animation-delay:-2.8s;animation-duration:4s"/><circle class="tw" cx="3.6" cy="73.2" r="0.7" fill="#FFFFFF" style="animation-delay:-0.1s;animation-duration:3s"/><circle class="tw" cx="122.1" cy="65.3" r="0.6" fill="#FFFFFF" style="animation-delay:-0s;animation-duration:2.1s"/><circle class="tw" cx="64.2" cy="161.8" r="0.7" fill="#BFF8FF" style="animation-delay:-0.4s;animation-duration:2.5s"/><circle class="tw" cx="53.2" cy="127.1" r="0.4" fill="#E3C9FF" style="animation-delay:-2.7s;animation-duration:4.4s"/><circle class="tw" cx="120.3" cy="102.7" r="0.7" fill="#FFC2F1" style="animation-delay:-1.4s;animation-duration:3.7s"/></g>
+ <path d="M22,4 H178 L196,22 V158 L178,176 H22 L4,158 V22 Z" fill="url(#glass)" opacity=".5"/>
+ <rect x="0" y="-20" width="200" height="14" fill="#00F0FF" opacity=".12"><animate attributeName="y" values="-20;180" dur="3.5s" begin="-2.4s" repeatCount="indefinite"/></rect>
+</g>
+<path class="pulse" d="M22,4 H178 L196,22 V158 L178,176 H22 L4,158 V22 Z" fill="none" stroke="#00F0FF" stroke-width="2.5" filter="url(#glow)" style="animation-delay:-2s"/>
+<g transform="translate(100 70)" filter="url(#softglow)"><g class="spin" style="animation-duration:12s"><ellipse rx="30" ry="11" fill="none" stroke="#00F0FF" stroke-width="2.6" transform="rotate(0)"/><ellipse rx="30" ry="11" fill="none" stroke="#00F0FF" stroke-width="2.6" transform="rotate(60)"/><ellipse rx="30" ry="11" fill="none" stroke="#00F0FF" stroke-width="2.6" transform="rotate(120)"/></g><circle r="6" fill="#FFFFFF" filter="url(#softglow)"/></g>
+<text x="100" y="136" text-anchor="middle" font-family="'Orbitron','Audiowide','Segoe UI','Trebuchet MS',Verdana,sans-serif" font-size="17" font-weight="900" letter-spacing="2" fill="#FFFFFF" filter="url(#softglow)">LEARNING</text>
+<text x="100" y="158" text-anchor="middle" font-family="'Fira Code','JetBrains Mono','Cascadia Code',Consolas,'Courier New',monospace" font-size="11" letter-spacing="1" fill="#00F0FF"><tspan class="blink">●</tspan> XP · ∞</text>
+</svg>
