@@ -76,6 +76,8 @@
 | 🎓 **FORMACIÓN** | Tecnólogo en Análisis y Desarrollo de Software |
 | ⚙️ **CLASE** | Software Developer · Databases & Backend |
 | 🧬 **HABILIDAD** | SQL · Automatización · Lógica de aplicaciones |
+| 🛰️ **CAMPO** | Soporte técnico · Redes · Racks · Starlink · CCTV |
+| 🤖 **IA** | Claude Code · Construcción de agentes |
 | 🌠 **ESTADO** | ![online](https://img.shields.io/badge/ONLINE-SIEMPRE_APRENDIENDO-00FFA3?style=flat-square&labelColor=02030D) |
 
 </td>
@@ -115,8 +117,51 @@
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
-<!-- ═════════════════ 05 · MISIONES ACTUALES ═════════════════ -->
-<img src="./assets/banner-05-misiones.svg" width="100%" alt="05 · Misiones actuales"/>
+<!-- ═════════════════ 05 · INFRAESTRUCTURA, REDES E IA ═════════════════ -->
+<img src="./assets/banner-05-infraestructura-ia.svg" width="100%" alt="05 · Infraestructura, redes e IA"/>
+
+<br/><br/>
+
+<sub><code>◢◤ MÓDULO DE SOPORTE E INFRAESTRUCTURA ◥◣</code></sub>
+
+<br/>
+
+<img src="./assets/skill-format.svg" width="150" alt="Formateo de equipos"/>
+<img src="./assets/skill-pc.svg" width="150" alt="Configuración de equipos de cómputo"/>
+<img src="./assets/skill-rack.svg" width="150" alt="Configuración de racks"/>
+<img src="./assets/skill-router.svg" width="150" alt="Configuración de routers"/>
+<br/>
+<img src="./assets/skill-starlink.svg" width="150" alt="Configuración de Starlink"/>
+<img src="./assets/skill-rj45.svg" width="150" alt="Ponchado de cableado"/>
+<img src="./assets/skill-cctv.svg" width="150" alt="NVR y cámaras"/>
+
+<br/><br/>
+
+<sub><code>◢◤ MÓDULO DE INTELIGENCIA ARTIFICIAL ◥◣</code></sub>
+
+<br/>
+
+<img src="./assets/skill-aicode.svg" width="150" alt="Uso de IA con Claude Code"/>
+<img src="./assets/skill-agents.svg" width="150" alt="Construcción de agentes"/>
+
+<br/><br/>
+
+| ⬢ | 🛠️ CAPACIDAD | 📋 DETALLE |
+|:-:|:--|:--|
+| 💽 | **Formateo de equipos** | Instalación y reinstalación de sistemas operativos y drivers |
+| 🖥️ | **Configuración de equipos de cómputo** | Puesta a punto de hardware y software para el usuario |
+| 🗄️ | **Configuración de racks** | Montaje y organización de equipos de red y servidores |
+| 📶 | **Routers** | Configuración de redes, Wi-Fi y conectividad |
+| 🛰️ | **Starlink** | Instalación y configuración de internet satelital |
+| 🔌 | **Ponchado de cableado** | Cableado estructurado con conectores RJ45 |
+| 📹 | **NVR y cámaras** | Instalación y configuración de sistemas de videovigilancia |
+| 🤖 | **IA · Claude Code** | Desarrollo de software asistido por inteligencia artificial |
+| 🧠 | **Construcción de agentes** | Diseño de agentes de IA que automatizan tareas |
+
+<img src="./assets/divider.svg" width="100%" alt=""/>
+
+<!-- ═════════════════ 06 · MISIONES ACTUALES ═════════════════ -->
+<img src="./assets/banner-06-misiones.svg" width="100%" alt="06 · Misiones actuales"/>
 
 <br/><br/>
 
@@ -130,8 +175,8 @@
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
-<!-- ═════════════════ 06 · TERMINAL ESPACIAL + FRASES LATERALES ═════════════════ -->
-<img src="./assets/banner-06-terminal.svg" width="100%" alt="06 · Terminal espacial"/>
+<!-- ═════════════════ 07 · TERMINAL ESPACIAL + FRASES LATERALES ═════════════════ -->
+<img src="./assets/banner-07-terminal.svg" width="100%" alt="07 · Terminal espacial"/>
 
 <br/><br/>
 
@@ -141,8 +186,8 @@
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
-<!-- ═════════════════ 07 · TELEMETRÍA ═════════════════ -->
-<img src="./assets/banner-07-telemetria.svg" width="100%" alt="07 · Telemetría de la nave"/>
+<!-- ═════════════════ 08 · TELEMETRÍA ═════════════════ -->
+<img src="./assets/banner-08-telemetria.svg" width="100%" alt="08 · Telemetría de la nave"/>
 
 <br/><br/>
 
